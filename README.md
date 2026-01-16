@@ -1,2 +1,3 @@
 # first-github-for-practice
 this is my first Git repository .....
+Author-Sandip Panday
